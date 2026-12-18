@@ -13,4 +13,4 @@ let num1:string="5";
 let num2:number=3;
 
 const result: number = num1+num2;  //Compile Time Error: Type 'string' is not assignable to type 'number'
-console.log(result);
+console.log(result+" is the result of addition of "+num1+" and "+num2);
